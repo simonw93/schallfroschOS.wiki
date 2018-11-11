@@ -8,5 +8,6 @@ The LCD menu is supposed to provide the following functions:
 In order to separate the logic from the view components, an observer pattern is implemented.
 
 ## Menu entries format
-It is necessary to agree upon a format to store the menu entries in. Ideas:
+It is necessary to agree upon a format to store the menu entries in.
+Ideas:
 1. 
